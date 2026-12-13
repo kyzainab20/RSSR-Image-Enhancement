@@ -43,7 +43,7 @@ disp('Please cite the original paper when using this algorithm.');
 disp('DOI: https://doi.org/10.1007/s13369-026-11155-8');
 disp('==================================================');
 
-x=im2double(imread('IMG_4177.jpg'));
+x=im2double(imread('IMG_4177.JPG'));
 
 HSV = rgb2hsv(x);
 %% delta > 0, increasing delta reduces illumination and increases contrast
