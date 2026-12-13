@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use RSSR in your research or comparative evaluations, please cite the original paper below."
+title: "RSSR: Refined Single-Scale Retinex"
+type: software
+authors:
+  - family-names: "Younis"
+    given-names: "Zainab Khalid"
+    orcid: "https://orcid.org/0000-0002-0349-4830"
+  - family-names: "Rahim"
+    given-names: "Mohd Shafry Mohd"
+  - family-names: "Mohamed"
+    given-names: "Farhan Bin"
+preferred-citation:
+  type: article
+  title: "Refined Single-Scale Retinex Algorithm for Uneven Illumination Correction in Digital Images"
+  authors:
+    - family-names: "Younis"
+      given-names: "Zainab Khalid"
+      orcid: "https://orcid.org/0000-0002-0349-4830"
+    - family-names: "Rahim"
+      given-names: "Mohd Shafry Mohd"
+    - family-names: "Mohamed"
+      given-names: "Farhan Bin"
+  journal: "Arabian Journal for Science and Engineering"
+  year: 2026
+  volume: 51
+  start: 17571
+  end: 17590
+  doi: "10.1007/s13369-026-11155-8"
